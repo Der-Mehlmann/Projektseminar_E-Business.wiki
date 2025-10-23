@@ -9,8 +9,8 @@ Willkommen im Projektseminar E-Business Wiki. Hier können wir alles Dokumentier
   - [Getting Started](Getting-Started)
   - [Programme](Programme)
 - Zusammenarbeit
-  - [Code Hochladen](Code Hochladen)
   - [Projekt Management](Projekt-Management)
+  - [Code](Code)
   - [Sonstiges](Sonstiges)
 - Operations
   - [Changelog](Changelog)
