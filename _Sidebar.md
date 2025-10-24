@@ -5,7 +5,7 @@
 - [[Aufbau]]
 - [[Meilensteine]]
 - [[Programme]]
-- [[Issues und PR's]]
+- [[Issues-und-PRs]]
 - [[Code]]
 - [[Changelog]]
 
