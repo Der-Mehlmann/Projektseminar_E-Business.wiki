@@ -33,6 +33,7 @@ Sie basiert auf dem Versionskontrollsystem **Git** und ermöglicht es Entwickler
 - [GitHub Docs](https://docs.github.com)  
 - [Git Grundlagen](https://git-scm.com/doc)
 
+---
 # 🧭 Übersicht: Visual Studio Code (VS Code)
 
 **Visual Studio Code (VS Code)** ist ein kostenloser, plattformübergreifender **Code-Editor** von Microsoft.  
@@ -104,7 +105,6 @@ Er unterstützt zahlreiche Programmiersprachen und bietet umfangreiche Erweiteru
 - [VS Code Webseite](https://code.visualstudio.com)  
 - [VS Code Dokumentation](https://code.visualstudio.com/docs)  
 - [VS Code Marketplace](https://marketplace.visualstudio.com/vscode)  
-- [GitHub Repository von VS Code](https://github.com/microsoft/vscode)
 
 # 🧭 Übersicht: Visual Studio Code (VS Code)
 
