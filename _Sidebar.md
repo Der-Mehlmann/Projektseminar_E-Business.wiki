@@ -17,5 +17,4 @@
 - [License (MIT)](https://github.com/Der-Mehlmann/Projektseminar_E-Business/blob/main/LICENSE)
 
 ## Help
-- [[Issues-und-PRs](How to file a bug)]
-- [[How to request a feature]]
+- [[Issues-und-PRs]]
