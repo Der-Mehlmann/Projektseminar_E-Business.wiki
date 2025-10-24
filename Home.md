@@ -16,6 +16,17 @@ Willkommen im Projektseminar E-Business Wiki. Hier können wir alles Dokumentier
   - [Changelog](Changelog)
   - [License](License)
 
+---
+
+## Game Wiki
+
+- Spieler
+
+- Gegner
+
+- Map
+
+
 ## Quick Links
 - Open issues: https://github.com/Der-Mehlmann/Projektseminar_E-Business/issues
 - Discussions: https://github.com/Der-Mehlmann/Projektseminar_E-Business/discussions
