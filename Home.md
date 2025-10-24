@@ -14,7 +14,6 @@ Willkommen im Projektseminar E-Business Wiki. Hier können wir alles Dokumentier
   - [Sonstiges](Sonstiges)
 - Operations
   - [Changelog](Changelog)
-  - [License](License)
 
 ---
 
