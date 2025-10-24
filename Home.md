@@ -10,7 +10,6 @@ Willkommen im Projektseminar E-Business Wiki. Hier können wir alles Dokumentier
   - [Programme](Programme)
 - Zusammenarbeit
   - [Issues und PR's](Issues und PR's)
-  - [Wer macht was?](Wer macht was?)
   - [Code](Code)
   - [Sonstiges](Sonstiges)
 - Operations
