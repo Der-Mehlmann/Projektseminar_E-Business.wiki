@@ -2,17 +2,15 @@
 
 ## Quick links
 - [[Home]]
-- [[Getting Started]]
-- [[Architecture]]
+- [[Aufbau]]
+- [[Meilensteine]]
 - [[Features]]
-- [[Usage]]
-- [[API Reference]]
-- [[Examples]]
-- [[FAQ]]
-- [[Troubleshooting]]
-- [[Contributing]]
+- [[Programme]]
+- [[Projekt Management]]
+- [[Code]]
+- [[Operations]]
 - [[Changelog]]
-- [[Roadmap]]
+- [[License]]
 
 ## Resources
 - [Repository](https://github.com/Der-Mehlmann/Projektseminar_E-Business)
