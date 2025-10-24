@@ -9,7 +9,8 @@ Willkommen im Projektseminar E-Business Wiki. Hier können wir alles Dokumentier
   - [Getting Started](Getting-Started)
   - [Programme](Programme)
 - Zusammenarbeit
-  - [Projekt Management](Projekt-Management)
+  - [Issues und PR's](Issues und PR's)
+  - [Wer macht was?](Wer macht was?)
   - [Code](Code)
   - [Sonstiges](Sonstiges)
 - Operations
