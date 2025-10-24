@@ -9,7 +9,6 @@
 - [[Code]]
 - [[Operations]]
 - [[Changelog]]
-- [[License]]
 
 ## Resources
 - [Repository](https://github.com/Der-Mehlmann/Projektseminar_E-Business)
