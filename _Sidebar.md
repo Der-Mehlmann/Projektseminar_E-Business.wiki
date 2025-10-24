@@ -4,7 +4,6 @@
 - [[Home]]
 - [[Aufbau]]
 - [[Meilensteine]]
-- [[Features]]
 - [[Programme]]
 - [[Projekt Management]]
 - [[Code]]
