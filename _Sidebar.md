@@ -7,7 +7,6 @@
 - [[Programme]]
 - [[Projekt Management]]
 - [[Code]]
-- [[Operations]]
 - [[Changelog]]
 
 ## Resources
