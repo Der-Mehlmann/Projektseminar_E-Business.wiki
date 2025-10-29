@@ -8,7 +8,7 @@
 ## Zusammenarbeit
 - [[Contributing]]
 - [[Labels]]
-- [[CODEOWNERS]]
+- [[Codeowners]]
 - [[Meilensteine]]
 - [[Issues-und-PRs]]
 
