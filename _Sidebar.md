@@ -5,8 +5,11 @@
 - [[Aufbau]]
 - [[Meilensteine]]
 - [[Programme]]
-- [[Issues-und-PRs]]
 - [[Code]]
+- [[Issues-und-PRs]]
+- [[Contributing]]
+- [[Labels]]
+- [[CODEOWNERS]]
 - [[Changelog]]
 
 ## Resources
@@ -16,5 +19,5 @@
 - [Releases](https://github.com/Der-Mehlmann/Projektseminar_E-Business/releases)
 - [License (MIT)](https://github.com/Der-Mehlmann/Projektseminar_E-Business/blob/main/LICENSE)
 
-## Help
+## Hilfe
 - [[Issues-und-PRs]]
