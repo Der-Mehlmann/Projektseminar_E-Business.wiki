@@ -2,18 +2,49 @@
 
 Milestones strukturieren die Arbeit in Phasen.
 
-## Vorschlag für Projektseminar
-- M1 – Projektaufsetzung
-  - Ziele: Repo‑Setup, Wiki, grundlegende Struktur, erste Seite online
-  - Beispiel‑Dauer: 1–2 Wochen
-- M2 – MVP (Funktionales Grundgerüst)
-  - Ziele: Kernfunktionen, Basis‑Navigation, responsives Layout
-  - Beispiel‑Dauer: 2–4 Wochen
-- M3 – Qualität & Usability
-  - Ziele: Accessibility, Performance, Feinschliff, Tests
-  - Beispiel‑Dauer: 2–3 Wochen
-- M4 – Abschluss/Abgabe
-  - Ziele: Stabilisierung, Doku finalisieren, Präsentation
+## Meilensteine
+- M0 – Projektaufsetzung
+  - Ziele: Repo‑Setup, Wiki, grundlegende Struktur
+  - Dauer: Viel zu lange\
+  \
+ **- DONE**
+- M1 – [Spieler bewegung](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/1)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Work in Progress** 
+- M2 – [Map + bewegende Map](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/2)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Planned**
+- M3 – [Monster Spawnen + Bewegungen (zum Spieler)](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/3)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Planned**
+- M4 – [Waffen + Schießen](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/4)
+  - Ziele: Repo‑Setup, Wiki, grundlegende Struktur
+- M5 – [Hitbox Interaktion](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/5)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Planned** 
+- M6 – [Items und Erfahrung droppen](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/6)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Planned**
+- M7 – [Erfahrung aufsammeln](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/7)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Planned** 
+- M8 – [Screens](https://github.com/Der-Mehlmann/Projektseminar_E-Business/milestone/8)
+  - Ziele: x
+  - Dauer: x\
+  \
+ **- Planned**
 
 
 
@@ -26,5 +57,3 @@ Milestones strukturieren die Arbeit in Phasen.
 - Milestones legst du unter „Issues → Milestones“ an.
 - Wähle klare, messbare Ziele für jeden Meilenstein.
 - Verlinke relevante Issues/PRs im Milestone‑Beschreibungstext.
-
-# **WORK IN PROGRESS**
