@@ -1,6 +1,6 @@
 # **Work in Progress**
 
-# CODEOWNERS
+# Codeowners
 
 Dieses Dokument erklärt Zuständigkeiten. CODEOWNERS regelt, wer automatisch als Reviewer vorgeschlagen wird, wenn Dateien in bestimmten Pfaden geändert werden.
 
