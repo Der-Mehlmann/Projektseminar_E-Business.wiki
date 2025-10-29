@@ -1,6 +1,17 @@
-Helpful links:
-- [Repo](https://github.com/Der-Mehlmann/Projektseminar_E-Business)
+## Nützliche Links
+- [Repository](https://github.com/Der-Mehlmann/Projektseminar_E-Business)
 - [Open issues](https://github.com/Der-Mehlmann/Projektseminar_E-Business/issues)
 - [Start a discussion](https://github.com/Der-Mehlmann/Projektseminar_E-Business/discussions)
+- [Releases](https://github.com/Der-Mehlmann/Projektseminar_E-Business/releases)
+- [License (MIT)](https://github.com/Der-Mehlmann/Projektseminar_E-Business/blob/main/LICENSE)
 
-Found a problem on this page? Please open an issue and include a link to the wiki page.
+## Zusammenarbeit
+- [[Contributing]]
+- [[Labels]]
+- [[CODEOWNERS]]
+- [[Meilensteine]]
+- [[Issues-und-PRs]]
+
+---
+Probleme auf dieser Seite gefunden? Bitte ein Issue öffnen und den Link zu dieser Wiki-Seite beilegen.  
+Diese Seite kannst du direkt im Wiki über „Edit“ oben rechts bearbeiten.
