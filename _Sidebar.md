@@ -9,7 +9,7 @@
 - [[Issues-und-PRs]]
 - [[Contributing]]
 - [[Labels]]
-- [[CODEOWNERS]]
+- [[Codeowners]]
 - [[Changelog]]
 
 ## Resources
