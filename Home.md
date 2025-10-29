@@ -13,7 +13,7 @@ Willkommen im Projektseminar E‑Business Wiki. Hier dokumentieren wir Projektst
   - [[Issues-und-PRs]]
   - [[Contributing]]
   - [[Labels]]
-  - [[CODEOWNERS]]
+  - [[Codeowners]]
 - Operations
   - [[Changelog]]
 
