@@ -22,4 +22,4 @@ Willkommen im Projektseminar E‑Business Wiki. Hier dokumentieren wir Projektst
 - Discussions: https://github.com/Der-Mehlmann/Projektseminar_E-Business/discussions
 - Lizenz (MIT): https://github.com/Der-Mehlmann/Projektseminar_E-Business/blob/main/LICENSE
 
-Hinweis: Nutze die linke Seitenleiste für die Navigation.
+> Hinweis: Nutze die linke Seitenleiste für die Navigation.
