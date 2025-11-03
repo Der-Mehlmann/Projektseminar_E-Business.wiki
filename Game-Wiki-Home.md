@@ -3,6 +3,7 @@
 This is the central wiki for our Vampire Survivors like game.
 
 ## Table of Contents
+- [Map](#map)
 - [Characters](#characters)
 - [Weapons](#weapons)
 - [Items](#items)
