@@ -17,6 +17,10 @@ Willkommen im Projektseminar E‑Business Wiki. Hier dokumentieren wir Projektst
 - Operations
   - [[Changelog]]
 
+- Game Wiki
+  - [[Changelog]]
+
+
 ## Quick Links
 - Offene Issues: https://github.com/Der-Mehlmann/Projektseminar_E-Business/issues
 - Discussions: https://github.com/Der-Mehlmann/Projektseminar_E-Business/discussions
