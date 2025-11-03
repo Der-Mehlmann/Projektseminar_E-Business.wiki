@@ -18,7 +18,7 @@ Willkommen im Projektseminar E‑Business Wiki. Hier dokumentieren wir Projektst
   - [[Changelog]]
 
 - Game Wiki
-  - [[Changelog]]
+  - [[Game-Wiki-Home]]
 
 
 ## Quick Links
