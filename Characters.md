@@ -1,7 +1,5 @@
 Template:
 
-Characters
-
 ### [Character Name]
 - **Description:**
 - **Starting Weapon:**
