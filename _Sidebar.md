@@ -11,6 +11,7 @@
 - [[Labels]]
 - [[Codeowners]]
 - [[Changelog]]
+- [[Game-Wiki-Home]]
 
 ## Resources
 - [Repository](https://github.com/Der-Mehlmann/Projektseminar_E-Business)
