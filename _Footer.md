@@ -4,6 +4,7 @@
 - [Start a discussion](https://github.com/Der-Mehlmann/Projektseminar_E-Business/discussions)
 - [Releases](https://github.com/Der-Mehlmann/Projektseminar_E-Business/releases)
 - [License (MIT)](https://github.com/Der-Mehlmann/Projektseminar_E-Business/blob/main/LICENSE)
+- [[Game-Wiki-Home]]
 
 ## Zusammenarbeit
 - [[Contributing]]
