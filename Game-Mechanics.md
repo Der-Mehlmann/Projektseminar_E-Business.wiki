@@ -1,0 +1,4 @@
+Template:
+
+### [Mechanic Name]
+- **Description:**
