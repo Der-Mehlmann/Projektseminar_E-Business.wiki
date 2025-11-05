@@ -1,7 +1,5 @@
 # Labels
 
-Ein einheitliches Label‑Set beschleunigt Triage, Priorisierung und Suche.
-
 ## Unsere Labels
 | Label | Farbe | Beschreibung |
 | :--- | :--- | :--- |
