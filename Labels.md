@@ -35,6 +35,3 @@ Farben sind Hex‑Codes.
 
 ## Tipps
 - In PRs Labels spiegeln den Änderungstyp (z. B. `type:feature`).
-
-
-# **IN WORK**
