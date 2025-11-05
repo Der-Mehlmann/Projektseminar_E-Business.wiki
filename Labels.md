@@ -2,7 +2,7 @@
 
 Ein einheitliches Label‑Set beschleunigt Triage, Priorisierung und Suche.
 
-## Empfohlene Labels
+## Unsere Labels
 | Label | Farbe | Beschreibung |
 | :--- | :--- | :--- |
 | `Status: To Do` | `#1d76db` | Confirmed issue, ready to be worked on. |
