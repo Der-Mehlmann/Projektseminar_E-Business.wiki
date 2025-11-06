@@ -54,7 +54,8 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 02 — 2025-11-06 bis 2025-11-12
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Grundlegende Map erstellt ([#14](../../issues/14), [#17](../../issues/17)) – [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Doppelter Tastatur-Input ([#16](../../issues/16)) – [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
 * *Keine relevanten Änderungen.*
@@ -63,10 +64,12 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * *Keine relevanten Bugfixes.*
 
 ### 📚 Docs
-* *Keine Updates an der Dokumentation.*
+* Use Case Diagramm erstellt & hinzugefügt ([#12](../../issues/12), [#25](../../issues/25)) – [@linusknauer](https://github.com/linusknauer), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
+* Copyright update ([#19](../../issues/19)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* ReadMe erstellt & hinzugefügt ([#20](../../issues/20)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Codeowners erstellt & hinzugefügt um PR Review anfragen zu automatisieren ([#22](../../issues/22)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
