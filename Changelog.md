@@ -34,211 +34,310 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 01 — 2025-10-30 bis 2025-11-05
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* Grunddateien hinzugefügt ([#1](../../issues/1), [#2](../../issues/2)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* Bildschirmskizzen erstellt & hinzugefügt ([#11](../../issues/11), [#15](../../issues/15)) – [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+
+### 🧹 Chore/Infra
+* Templates für Issues und PR's hinzugefügt ([#3](../../issues/3), [#4](../../issues/4), [#5](../../issues/5), [#6](../../issues/6), [#7](../../issues/7), [#8](../../issues/8), [#10](../../issues/10)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
 
 ## Woche 02 — 2025-11-06 bis 2025-11-12
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
 
 ## Woche 03 — 2025-11-13 bis 2025-11-19
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
 
 ## Woche 04 — 2025-11-20 bis 2025-11-26
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 05 — 2025-11-27 bis 2025-12-03
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
 
 ## Woche 06 — 2025-12-04 bis 2025-12-10
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 07 — 2025-12-11 bis 2025-12-17
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 08 — 2025-12-18 bis 2025-12-24
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 09 — 2025-12-25 bis 2025-12-31
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 10 — 2026-01-01 bis 2026-01-07
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 11 — 2026-01-08 bis 2026-01-14
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 12 — 2026-01-15 bis 2026-01-21
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 13 — 2026-01-22 bis 2026-01-28
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 14 — 2026-01-29 bis 2026-02-04
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
 
 ## Woche 15 — 2026-02-05 bis 2026-02-11
-### Added
-- …
-### Changed
-- …
-### Fixed
-- …
-### Docs
-- …
-### Chore/Infra
-- …
-### Security
-- …
+### ✨ Added
+* *Keine relevanten Änderungen.*
+
+### 🔄 Changed
+* *Keine relevanten Änderungen.*
+
+### 🐛 Fixed
+* *Keine relevanten Bugfixes.*
+
+### 📚 Docs
+* *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
