@@ -87,16 +87,17 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 03 — 2025-11-13 bis 2025-11-19
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* returnIfBorder Funktion ([#23](../issues/23)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Refactor Index.js ([#31](../issues/31), [#32](../issues/32)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Out of Bound bei Map ([#21](../issues/21), [#34](../issues/34)) - [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* drawMapInRange not defined ([#35](../issues/35)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
 
 ### 📚 Docs
-* *Keine Updates an der Dokumentation.*
+* Klassendiagramm erstellt ([#26](../issues/26), [#36](../issues/36)) – [@Richard12434](https://github.com/Richard12434), [@skrirex](https://github.com/skrirex), [@Meusel](https://github.com/Meusel), [@Konrad003](https://github.com/Konrad003), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
 * *Keine internen Änderungen.*
