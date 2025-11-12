@@ -27,6 +27,16 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 - Fixed: „Null-Check im Checkout verhindert Absturz (#51, danke @bob)“
 - Docs: „Wiki: Contributing ergänzt (PR #60)“
 
+### Templates
+[@Der-Mehlmann](https://github.com/Der-Mehlmann)
+[@Richard12434](https://github.com/Richard12434)
+[@linusknauer](https://github.com/linusknauer)
+[@skrirex](https://github.com/skrirex)
+[@Meusel](https://github.com/Meusel)
+[@Konrad003](https://github.com/Konrad003)
+
+Issues: ([#XX](../../issues/XX))
+
 ---
 
 # Wöchentliche Einträge
