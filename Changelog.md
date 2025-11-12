@@ -88,6 +88,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 ## Woche 03 — 2025-11-13 bis 2025-11-19
 ### ✨ Added
 * returnIfBorder Funktion ([#23](../issues/23)) - [@Richard12434](https://github.com/Richard12434)
+* JavaScript Files für jede Klasse ([#27](../issues/27)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
 * Refactor Index.js ([#31](../issues/31), [#32](../issues/32)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
