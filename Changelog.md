@@ -35,7 +35,7 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 [@Meusel](https://github.com/Meusel)
 [@Konrad003](https://github.com/Konrad003)
 
-Issues: ([#XX](../../issues/XX))
+Issues: ([#XX](../Projektseminar_E-Business/issues/123))
 
 ---
 
@@ -45,7 +45,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 01 — 2025-10-30 bis 2025-11-05
 ### ✨ Added
-* Grunddateien hinzugefügt ([#1](../../issues/1), [#2](../../issues/2)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Grunddateien hinzugefügt ([#1](../Projektseminar_E-Business/issues/1), [#2](../Projektseminar_E-Business/issues/2)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔄 Changed
 * *Keine relevanten Änderungen.*
@@ -54,18 +54,18 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * *Keine relevanten Bugfixes.*
 
 ### 📚 Docs
-* Bildschirmskizzen erstellt & hinzugefügt ([#11](../../issues/11), [#15](../../issues/15)) – [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Bildschirmskizzen erstellt & hinzugefügt ([#11](../Projektseminar_E-Business/issues/11), [#15](../Projektseminar_E-Business/issues/15)) – [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
-* Templates für Issues und PR's hinzugefügt ([#3](../../issues/3), [#4](../../issues/4), [#5](../../issues/5), [#6](../../issues/6), [#7](../../issues/7), [#8](../../issues/8), [#10](../../issues/10)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Templates für Issues und PR's hinzugefügt ([#3](../Projektseminar_E-Business/issues/3), [#4](../Projektseminar_E-Business/issues/4), [#5](../Projektseminar_E-Business/issues/5), [#6](../Projektseminar_E-Business/issues/6), [#7](../Projektseminar_E-Business/issues/7), [#8](../Projektseminar_E-Business/issues/8), [#10](../Projektseminar_E-Business/issues/10)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
 
 ## Woche 02 — 2025-11-06 bis 2025-11-12
 ### ✨ Added
-* Grundlegende Map erstellt ([#14](../../issues/14), [#17](../../issues/17)) – [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
-* Doppelter Tastatur-Input ([#16](../../issues/16)) – [@Richard12434](https://github.com/Richard12434)
+* Grundlegende Map erstellt ([#14](../Projektseminar_E-Business/issues/14), [#17](../Projektseminar_E-Business/issues/17)) – [@Richard12434](https://github.com/Richard12434), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Doppelter Tastatur-Input ([#16](../Projektseminar_E-Business/issues/16)) – [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
 * *Keine relevanten Änderungen.*
@@ -74,12 +74,12 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * *Keine relevanten Bugfixes.*
 
 ### 📚 Docs
-* Use Case Diagramm erstellt & hinzugefügt ([#12](../../issues/12), [#25](../../issues/25)) – [@linusknauer](https://github.com/linusknauer), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Use Case Diagramm erstellt & hinzugefügt ([#12](../Projektseminar_E-Business/issues/12), [#25](../Projektseminar_E-Business/issues/25)) – [@linusknauer](https://github.com/linusknauer), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
-* Copyright update ([#19](../../issues/19)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
-* ReadMe erstellt & hinzugefügt ([#20](../../issues/20)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
-* Codeowners erstellt & hinzugefügt um PR Review anfragen zu automatisieren ([#22](../../issues/22)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Copyright update ([#19](../Projektseminar_E-Business/issues/19)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* ReadMe erstellt & hinzugefügt ([#20](../Projektseminar_E-Business/issues/20)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Codeowners erstellt & hinzugefügt um PR Review anfragen zu automatisieren ([#22](../Projektseminar_E-Business/issues/22)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
