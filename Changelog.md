@@ -45,7 +45,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 01 — 2025-10-30 bis 2025-11-05
 ### ✨ Added
-* Grunddateien hinzugefügt ([#1](../Projektseminar_E-Business/issues/1), [#2](../Projektseminar_E-Business/issues/2)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Grunddateien hinzugefügt ([#1](../issues/1), [#2](../Projektseminar_E-Business/issues/2)) – [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔄 Changed
 * *Keine relevanten Änderungen.*
