@@ -109,19 +109,27 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 04 — 2025-11-20 bis 2025-11-26
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Imports in game.js hinzugefügt ([#39](../issues/39), [#59](../issues/59), [#70](../issues/70)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer), [@skrirex](https://github.com/skrirex), [@Meusel](https://github.com/Meusel), [@Konrad003](https://github.com/Konrad003)
+* Enemy class erstellt ([#46](../issues/46), [#60](../issues/60)) - [@Richard12434](https://github.com/Richard12434), [@skrirex](https://github.com/skrirex),  [@Meusel](https://github.com/Meusel)
+* Entity class erstellt ([#44](../issues/44), [#49](../issues/49)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer), [@konrad003](https://github.com/konrad003), [@Meusel](https://github.com/Meusel)
+* Player class erstellt ([#45](../issues/45), [#50](../issues/50)) - [@konrad003](https://github.com/konrad003)
+* grobes Game Layout erstellt ([#66](../issues/66)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Refactored all JS Files ([#61](../issues/61)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
+* Moved functions from index.js to map.js ([#38](../issues/38), [#58](../issues/58)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Player was faster than Camera ([#68](../issues/68)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
+* Player and Camera did not respect borders ([#69](../issues/69)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
+* Player and Cam were not centered ([#67](../issues/67)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
+* Connected all Files to one another ([#42](../issues/42), [#xx](../issues/xx), [#63](../issues/63)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
 
 ### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
+* Issue und PR Template angepasst ([#48](../issues/48)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
