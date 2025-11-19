@@ -123,7 +123,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Player was faster than Camera ([#68](../issues/68)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
 * Player and Camera did not respect borders ([#69](../issues/69)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
 * Player and Cam were not centered ([#67](../issues/67)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
-* Connected all Files to one another ([#42](../issues/42), [#xx](../issues/xx), [#63](../issues/63)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Connected all Files to one another ([#42](../issues/42), [#75](../issues/75), [#63](../issues/63), [#76](../issues/76)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
