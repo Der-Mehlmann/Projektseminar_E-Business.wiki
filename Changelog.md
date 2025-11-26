@@ -7,7 +7,7 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 ---
 
 ## Leitfaden: So pflegst du das Changelog
-- Wann? Trage Änderungen direkt bei Merge/Abschluss ein; spätestens zum nächsten treffen.
+- Wann? Trage Änderungen direkt bei Merge/Abschluss ein; spätestens zum nächsten Treffen.
 - Was? Kurze, präzise Stichpunkte mit Verlinkungen:
   - Verlinke Issues/PRs: „#123“ oder „[#123](https://github.com/Der-Mehlmann/Projektseminar_E-Business/issues/123)“
   - Erwähne Beteiligte: „@handle“
@@ -23,7 +23,7 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 - Security – sicherheitsrelevante Änderungen
 
 ### Beispiel
-- Added: „Produktkarte hinzugefügt (#42, von @alice)“
+- Added: „Produktkarte hinzugefügt (#42, von @heidi)“
 - Fixed: „Null-Check im Checkout verhindert Absturz (#51, danke @bob)“
 - Docs: „Wiki: Contributing ergänzt (PR #60)“
 
