@@ -123,7 +123,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Player was faster than Camera ([#68](../issues/68)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
 * Player and Camera did not respect borders ([#69](../issues/69)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
 * Player and Cam were not centered ([#67](../issues/67)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer)
-* Connected all Files to one another ([#42](../issues/42), [#xx](../issues/xx), [#63](../issues/63)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Connected all Files to one another ([#42](../issues/42), [#63](../issues/63)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
@@ -138,19 +138,26 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 05 — 2025-11-27 bis 2025-12-03
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Spawn enemy on Border ([#47](../issues/47), [#78](../issues/78)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434), [@linusknauer](https://github.com/linusknauer), [@skrirex](https://github.com/skrirex), [@Meusel](https://github.com/Meusel), [@Konrad003](https://github.com/Konrad003)
+* Monster despawn ([#62](../issues/62)) - [@Konrad003](https://github.com/Konrad003), [@skrirex](https://github.com/skrirex)
+* graphics for Map testing ([#74](../issues/74), [#89](../issues/89), [#90](../issues/90), [#71](../issues/71)) - [@Richard12434](https://github.com/Richard12434)
+* added Range Enemy ([#92](../issues/92), [#86](../issues/86)) - [@Konrad003](https://github.com/Konrad003), [@skrirex](https://github.com/skrirex)
+* added obstacles to map ([#72](../issues/72), [#97](../issues/97)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Refactoring of Enemy ([#91](../issues/91), [#94](../issues/94)) - [@linusknauer](https://github.com/linusknauer), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* moved enemy functions from game.js to enemy.js ([#79](../issues/79), [#95](../issues/95)) - [@Konrad003](https://github.com/Konrad003)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed Import Path for Entity in Enemy ([#77](../issues/77), [#75](../issues/75)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Fixed import paths in game.js and update stylesheet link in index.html ([#76](../issues/76), [#93](../issues/93)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* 
 
 ### 📚 Docs
-* *Keine Updates an der Dokumentation.*
+* Update class diagram ([#80](../issues/80), [#87](../issues/87)) – [@Meusel](https://github.com/Meusel)
 
 ### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
+* Image optimizing ([#96](../issues/96)) - [@img-bot](https://github.com/apps/imgbot)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
