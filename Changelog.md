@@ -165,19 +165,26 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 06 — 2025-12-04 bis 2025-12-10
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added minimap rendering to game and map modules ([117](../issues/117), [111](../issues/111)) - [@Richard12434](https://github.com/Richard12434)
+* Added enemy item drop ([110](../issues/110), [103](../issues/103)) - [@skrirex](https://github.com/skrirex)
+* Added collisions between monsters ([100](../issues/100), [134](../issues/134)) - [@Richard12434](https://github.com/Richard12434), [@skrirex](https://github.com/skrirex), [@Konrad003](https://github.com/Konrad003) 
+* Added screen Implementation ([65](../issues/65), [128](../issues/128)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Added XP Drop ([135](../issues/135), [137](../issues/137)) - [@skrirex](https://github.com/skrirex)
+* Added movement speed Boost Item ([139](../issues/139), [140](../issues/140)) - [@skrirex](https://github.com/skrirex)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Changed Spelling error in map.js ([134](../issues/134), [118](../issues/118)) - [@Richard12434](https://github.com/Richard12434)
+* Refactored ([125](../issues/125), [133](../issues/133)) - [@Konrad003](https://github.com/Konrad003)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed Map Implementation Bugs ([130](../issues/130), [129](../issues/129), [127](../issues/127), [126](../issues/126), [124](../issues/124), [122](../issues/122), [121](../issues/121), [119](../issues/119), [120](../issues/120), [123](../issues/123)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434)
+* Fixed diagonal movement for player ([114](../issues/114), [113](../issues/113)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
 
 ### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
+* Added gitignore file ([131](../issues/131)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
