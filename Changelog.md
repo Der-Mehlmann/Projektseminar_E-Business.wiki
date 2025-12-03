@@ -7,7 +7,7 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 ---
 
 ## Leitfaden: So pflegst du das Changelog
-- Wann? Trage Änderungen direkt bei Merge/Abschluss ein; spätestens zum nächsten treffen.
+- Wann? Trage Änderungen direkt bei Merge/Abschluss ein; spätestens zum nächsten Treffen.
 - Was? Kurze, präzise Stichpunkte mit Verlinkungen:
   - Verlinke Issues/PRs: „#123“ oder „[#123](https://github.com/Der-Mehlmann/Projektseminar_E-Business/issues/123)“
   - Erwähne Beteiligte: „@handle“
@@ -23,7 +23,7 @@ Siehe auch: [[Labels]] · [[Issues-und-PRs]] · [[Meilensteine]] · [[Contributi
 - Security – sicherheitsrelevante Änderungen
 
 ### Beispiel
-- Added: „Produktkarte hinzugefügt (#42, von @alice)“
+- Added: „Produktkarte hinzugefügt (#42, von @heidi)“
 - Fixed: „Null-Check im Checkout verhindert Absturz (#51, danke @bob)“
 - Docs: „Wiki: Contributing ergänzt (PR #60)“
 
@@ -143,15 +143,18 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * graphics for Map testing ([#74](../issues/74), [#89](../issues/89), [#90](../issues/90), [#71](../issues/71)) - [@Richard12434](https://github.com/Richard12434)
 * added Range Enemy ([#92](../issues/92), [#86](../issues/86)) - [@Konrad003](https://github.com/Konrad003), [@skrirex](https://github.com/skrirex)
 * added obstacles to map ([#72](../issues/72), [#97](../issues/97)) - [@Richard12434](https://github.com/Richard12434)
+* added all Screens for UI ([#64](../issues/64), [#104](../issues/104)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Improve enemy movement with map collision checks ([#106](../issues/106), [#99](../issues/99)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
 * Refactoring of Enemy ([#91](../issues/91), [#94](../issues/94)) - [@linusknauer](https://github.com/linusknauer), [@Der-Mehlmann](https://github.com/Der-Mehlmann)
-* moved enemy functions from game.js to enemy.js ([#79](../issues/79), [#95](../issues/95)) - [@Konrad003](https://github.com/Konrad003)
+* moved enemy functions from game.js to enemy.js ([#79](../issues/79), [#95](../issues/95), [#78](../issues/78)) - [@Konrad003](https://github.com/Konrad003)
+* added new classes and refactored all affected Files ([#98](../issues/98), [#85](../issues/85)) - [@Konrad003](https://github.com/Konrad003)
+
 
 ### 🐛 Fixed
 * Fixed Import Path for Entity in Enemy ([#77](../issues/77), [#75](../issues/75)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 * Fixed import paths in game.js and update stylesheet link in index.html ([#76](../issues/76), [#93](../issues/93)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
-* 
 
 ### 📚 Docs
 * Update class diagram ([#80](../issues/80), [#87](../issues/87)) – [@Meusel](https://github.com/Meusel)
