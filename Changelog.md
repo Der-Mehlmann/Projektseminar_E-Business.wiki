@@ -174,6 +174,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Added screen Implementation ([65](../issues/65), [128](../issues/128)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 * Added XP Drop ([135](../issues/135), [137](../issues/137)) - [@skrirex](https://github.com/skrirex)
 * Added movement speed Boost Item ([139](../issues/139), [140](../issues/140)) - [@skrirex](https://github.com/skrirex)
+* Added Timer + game end after 10 Minutes ([83](../issues/83), [138](../issues/138)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔄 Changed
 * Changed Spelling error in map.js ([134](../issues/134), [118](../issues/118)) - [@Richard12434](https://github.com/Richard12434)
