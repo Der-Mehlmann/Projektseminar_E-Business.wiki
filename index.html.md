@@ -1,21 +1,49 @@
-# Index (Einstiegspunkt)
+# Index.html Documentation
 
-Die `index.html` bildet das Grundgerüst der Anwendung und dient als Einstiegspunkt für das Spiel.
+The `index.html` file serves as the entry point for the **Vampirio.io** browser game. It structures the game's interface, including the main menu, settings, game HUD (Heads-Up Display), and overlay screens for pausing, winning, or losing the game.
 
-## Struktur
+## File Structure Overview
 
-*   **Canvas (`<canvas id="game">`)**
-    *   Dies ist die zentrale Zeichenfläche für das Spiel.
-    *   **Auflösung:** Festgelegt auf `800x800` Pixel.
-    *   Hierauf zeichnet der `ctx` (Context), der an Klassen wie `Map` übergeben wird.
+The file uses standard HTML5 structure and imports:
+- **CSS**: `./Code/cssFiles/style.css`
+- **JavaScript**: `./Code/javaScriptFiles/game.js` (loaded as a module with `defer`)
 
-*   **Benutzeroberfläche (UI)**
-    *   Enthält einen Startbildschirm-Container (`<div id="Startscreen">`) mit dem Spieltitel "Vampirio".
+## Screens
 
-## Einbindung von Ressourcen
+The application is a single-page interface divided into several `<section>` elements, each representing a different screen state. These screens are toggled via JavaScript.
 
-*   **Stylesheets:**
-    *   Das Styling wird über `./Code/cssFiles/style.css` geladen.
-*   **JavaScript-Logik:**
-    *   Die Hauptlogik wird über das Modul `./Code/javaScriptFiles/game.js` eingebunden.
-    *   **Wichtig:** Das Script wird als `type="module"` geladen, was die Verwendung von `import`/`export` Syntax in den JavaScript-Dateien ermöglicht (z. B. Import der `Map` Klasse in `game.js`).
+### 1. Game Screen (`#gameScreen`)
+This is the main gameplay area.
+- **Canvas**: A `<canvas>` element (`id="game"`) sized 800x800 rendering the game world.
+- **HUD**: A top panel displaying:
+  - **Time**: Current survival time.
+  - **Title**: "VAMPIRIO.IO".
+  - **XP**: Current experience points.
+
+### 2. Start Screen (`#startScreen`)
+The initial landing page.
+- **Title**: Displays the game title.
+- **Controls**:
+  - `Start Game`: Triggers `Game.start()`.
+  - `Settings`: Triggers `Game.settings()`.
+
+### 3. Settings Screen (`#settingsScreen`)
+Allows configuration of game parameters.
+- **Sound Settings**: Volume slider and sound effects toggle.
+- **Game Settings**: Game speed slider.
+- **Key Settings**: Remap keys for movement (Up, Left, Down, Right). Defaults are WASD.
+- **Navigation**: Back button returning to the home screen.
+
+### 4. Pause Screen (`#pauseScreen`)
+An overlay appearing when the game is paused.
+- Options to Resume, Open Settings, Return to Main Menu.
+- Debug/Dev buttons to manually trigger "Defeat" or "Win" states.
+
+### 5. End Screens
+- **Defeat Screen (`#defeatScreen`)**: Shown when the player dies.
+- **Win Screen (`#winScreen`)**: Shown when the player survives the required duration.
+- **Stats**: Both screens display a summary of Time Survived, XP Gained, and Kill Count.
+
+## Key Dependencies
+- **Style**: Relying on `overlay-dark`, `screen`, `hud-item`, and `btn` classes for theming.
+- **Logic**: Heavily relies on a global `Game` object exposed by `game.js` to handle navigation (`Game.start()`, `Game.home()`, etc.).
