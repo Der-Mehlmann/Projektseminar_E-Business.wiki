@@ -38,6 +38,11 @@ Konvertiert Pixel-Koordinaten (x, y) in das entsprechende Kachel-Objekt im Grid.
 #### `rightFree` / `topFree`  /  `leftFree` / `topdownFree`
 Wrapper-Methoden für `checkIfFree`, um spezifische Richtungen (rechts, oben, links, rechts) einfacher abzufragen.
 
+### `drawMiniMap`
+Zeichnet oben links die MiniMap laut dem map1.png
+Zeichnet den Spieler verhältnismäßig klein ein.
+Die Enemys werden extern gezeichnet in der game.js, rufen jedoch trotzdem die Methode drawMiniEnemy aus map.js auf.
+
 ## 2. Kartenerstellung (Tiled)
 
 Die Karten werden extern mit dem **Tiled Map Editor** erstellt. Die Projektdateien befinden sich im Ordner `Code/Tiled/`.
