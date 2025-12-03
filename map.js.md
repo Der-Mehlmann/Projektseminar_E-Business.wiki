@@ -1,6 +1,6 @@
 # Map Dokumentation
 
-Die **Map**-Klasse (`Code/javaScriptFiles/map.js`) verwaltet die Darstellung der Spielwelt, das Laden der Kacheln (Tiles) und die Kollisionserkennung. Die Kartendaten selbst werden mit dem **Tiled Map Editor** erstellt und als JSON exportiert.
+Die **Map**-Klasse (`Code/javaScriptFiles/map.js`) verwaltet die Darstellung der Spielwelt, das Laden der Kacheln (Tiles), die Minimap und die Kollisionserkennung. Die Kartendaten selbst werden mit dem **Tiled Map Editor** erstellt und als JSON exportiert. Die MiniMap wird als png gespeichert und immer komplett gezeichnet.
 
 ## 1. Map Klasse (`map.js`)
 
@@ -14,14 +14,15 @@ Der Konstruktor initialisiert die Karte basierend auf den übergebenen `mapData`
     *   `FOV`: Field of View (Sichtfeld).
     *   `ctx`: Der Canvas Rendering Context zum Zeichnen.
 *   **Funktionalität:**
-    *   Lädt das Tileset-Bild: `./Graphics/terrain_tiles_v2.png`.
+    *   Lädt das Tileset-Bild: `Graphics/terrain_tiles_v2.png`.
+    *   Lädt das Map-image: `Graphics/map1.png`.
     *   Berechnet Kacheln pro Zeile (`tilesPerRow`).
     *   Startet das Laden der Tile-Daten (`loadTileData`).
 
 ### Wichtige Methoden
 
 #### `checkIfFree(mainEntityKoord, entityX, entityY, ...)`
-Dies ist das zentrale Kollisionssystem. Es überprüft, ob sich eine Entität (z.B. Spieler) an eine bestimmte Position bewegen darf.
+Dies ist das zentrale Kollisionssystem. Es überprüft, ob sich eine Entität (z.B. Spieler) an eine bestimmte Position bewegen darf. Diese Überpüfung bezieht sich nur auf Map-Interne Hindernisse, nicht auf andere Entitys.
 
 **Logik:**
 1.  **Grenzen prüfen:** Stellt sicher, dass die Bewegung nicht aus der Karte hinausführt (`< 0` oder `> MapLong`).
@@ -34,8 +35,8 @@ Konvertiert Pixel-Koordinaten (x, y) in das entsprechende Kachel-Objekt im Grid.
 *   `column = Math.floor(x / this.tilelength)`
 *   `row = Math.floor(y / this.tilelength)`
 
-#### `rightFree` / `topFree`
-Wrapper-Methoden für `checkIfFree`, um spezifische Richtungen (rechts, oben) einfacher abzufragen.
+#### `rightFree` / `topFree`  /  `leftFree` / `topdownFree`
+Wrapper-Methoden für `checkIfFree`, um spezifische Richtungen (rechts, oben, links, rechts) einfacher abzufragen.
 
 ## 2. Kartenerstellung (Tiled)
 
