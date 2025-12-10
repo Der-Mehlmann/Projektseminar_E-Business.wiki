@@ -197,19 +197,32 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 07 — 2025-12-11 bis 2025-12-17
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added XP-System ([148](../issues/148), [171](../issues/171)) - [@Konrad003](https://github.com/Konrad003)
+* Added Map height ([107](../issues/107), [163](../issues/163)) - [@Richard12434](https://github.com/Richard12434)
+* Added HealDrop Item ([144](../issues/144), [145](../issues/145)) - [@skrirex](https://github.com/skrirex)
+* Added pick up Function ([146](../issues/146), [164](../issues/164)) - [@skrirex](https://github.com/skrirex)
+* Added second-bigger Map ([154](../issues/154), [160](../issues/160)) - [@Richard12434](https://github.com/Richard12434)
+* Added Enemy Push ([175](../issues/175), [142](../issues/142)) - [@Richard12434](https://github.com/Richard12434)
+* Added Killcounter ([170](../issues/170), [152](../issues/152)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Added Map Choice Screen ([169](../issues/169), [156](../issues/156)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Added Health, Damage and Die ([173](../issues/173), [174](../issues/174)) - [@Konrad003](https://github.com/Konrad003)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Change Font ([150](../issues/150), [157](../issues/157)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Changed FOV & Hitbox ([162](../issues/162), [155](../issues/155)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Map Draw ([166](../issues/166), [167](../issues/167)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Fix formatting and clean up enemy.js ([179](../issues/179)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Fixed Brackets in enemy.js ([176](../issues/176), [177](../issues/177)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed onDeath initialisation ([180](../issues/180), [181](../issues/181)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@Richard12434](https://github.com/Richard12434)
+* Fixed restart Bug ([132](../issues/132), [172](../issues/172)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann) 
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
 
 ### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
+* Optimized Images ([165](../issues/165)) - @imgbot
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
