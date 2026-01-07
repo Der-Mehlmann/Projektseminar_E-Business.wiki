@@ -231,16 +231,18 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 08 — 2025-12-18 bis 2025-12-24
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added LevelUp Screen ([153](../issues/153), [206](../issues/206)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Refactored ([#192](../issues/192), [#196](../issues/196)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Refactored game.js ([#198](../issues/198), [#199](../issues/199)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed Player Drawing Bug ([#190](../issues/190)) - [@linusknauer](https://github.com/linusknauer)
+* Fixed Health- & XP-Bar Bug ([#191](../issues/191), [#202](../issues/202)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 📚 Docs
-* *Keine Updates an der Dokumentation.*
+* Klassendiagram überarbeitet und aktualisiert ([#192](../issues/192), [#196](../issues/196)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
 * *Keine internen Änderungen.*
