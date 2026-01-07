@@ -296,13 +296,18 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 11 — 2026-01-08 bis 2026-01-14
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added Monster Pathfinding ([#108](../issues/108), [#223](../issues/223)) - [@Richard12434](https://github.com/Richard12434)
+* Added Testing for Pathfinding ([#193](../issues/193), [#216](../issues/216)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Connected Front- & Backend ([#149](../issues/149), [#219](../issues/219)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Extended Ranged Enemy ([#194](../issues/194), [#207](../issues/207)) - [@Konrad003](https://github.com/Konrad003)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Reduced Enemy Collision Equation ([#141](../issues/141), [#217](../issues/217)) - [@Richard12434](https://github.com/Richard12434)
+* Enemies spawn near Player ([#205](../issues/205), [#161](../issues/161)) - [@Skrirex](https://github.com/Skrirex)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed wrong Weapon initialisation ([#221](../issues/221), [#222](../issues/222)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Fixed Game Reset ([#183](../issues/183), [#204](../issues/204)) -  [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
