@@ -275,27 +275,6 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 10 — 2026-01-01 bis 2026-01-07
 ### ✨ Added
-* *Keine relevanten Änderungen.*
-
-### 🔄 Changed
-* *Keine relevanten Änderungen.*
-
-### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
-
-### 📚 Docs
-* *Keine Updates an der Dokumentation.*
-
-### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
-
-### 🔒 Security
-* *Keine Sicherheitsupdates.*
-
-
-
-## Woche 11 — 2026-01-08 bis 2026-01-14
-### ✨ Added
 * Added Monster Pathfinding ([#108](../issues/108), [#223](../issues/223)) - [@Richard12434](https://github.com/Richard12434)
 * Added Testing for Pathfinding ([#193](../issues/193), [#216](../issues/216)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 * Connected Front- & Backend ([#149](../issues/149), [#219](../issues/219)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
@@ -311,6 +290,32 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
+
+### 🧹 Chore/Infra
+* *Keine internen Änderungen.*
+
+### 🔒 Security
+* *Keine Sicherheitsupdates.*
+
+
+
+## Woche 11 — 2026-01-08 bis 2026-01-14
+### ✨ Added
+* Implemented Enemies & Items ([#209](../issues/209), [#240](../issues/240)) - [@Skrirex](https://github.com/Skrirex), [@Richard12434](https://github.com/Richard12434)
+
+### 🔄 Changed
+* Changed Enemy Spawn Logic ([#212](../issues/212), [#237](../issues/237)) - [@Richard12434](https://github.com/Richard12434)
+* Changed Item Class ([#232](../issues/232), [#201](../issues/201)) - [@Skrirex](https://github.com/Skrirex)
+* Changed Map height ([#276](../issues/276)) - [@Richard12434](https://github.com/Richard12434)
+
+### 🐛 Fixed
+* Fixed Godmode Enemy dying ([#220](../issues/220), [#227](../issues/227)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Fixed Bug in main ([#234](../issues/234) - [@Richard12434](https://github.com/Richard12434)
+* Fixed restart of Items ([#232](../issues/232), [#235](../issues/235)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed Enemy Handling in Godmode ([#231](../issues/231), [#268](../issues/268)) - [@Richard12434](https://github.com/Richard12434)
+
+### 📚 Docs
+* Updated the Class Diagram ([#233](../issues/233)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
 * *Keine internen Änderungen.*
