@@ -322,13 +322,18 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 12 — 2026-01-15 bis 2026-01-21
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added Enemies ([#241](../issues/241), [#242](../issues/242), [#243](../issues/243), [#244](../issues/244), [#246](../issues/246), [#245](../issues/245), [#247](../issues/247), [#263](../issues/263), [#268](../issues/268), [#270](../issues/270), [#277](../issues/277)) - [@Richard12434](https://github.com/Richard12434)
+* Added Equipments ([#248](../issues/248), [#264](../issues/264), [#265](../issues/265), [#266](../issues/266), [#197](../issues/197), [#272](../issues/272), [#289](../issues/289), [#208](../issues/208), [#252](../issues/252), [#253](../issues/253), [#254](../issues/254), [#255](../issues/255), [#256](../issues/256), [#257](../issues/257), [#251](../issues/251)) - [@Richard12434](https://github.com/Richard12434)
+* Added New Map ([#280](../issues/280), [#285](../issues/285)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
 * *Keine relevanten Änderungen.*
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed moving with Shift Key ([#260](../issues/260), [#115](../issues/115)) - [@Konrad003](https://github.com/Konrad003), [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* Fixed Enemy Spawn ([#212](../issues/212), [#237](../issues/237), [#237](../issues/237), [#275](../issues/275), [#291](../issues/291)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed Esc Button Logic ([#249](../issues/249), [#283](../issues/283)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Fixed Players and Enemies walk to Edge of Map ([#236](../issues/236), [#288](../issues/288)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
