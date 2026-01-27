@@ -353,13 +353,17 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 13 — 2026-01-22 bis 2026-01-28
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added Items ([#289](../issues/289), [#290](../issues/290), [#296](../issues/296), [#312](../issues/312), [#295](../issues/295), [#292](../issues/292), [#293](../issues/293), [#294](../issues/294), [#297](../issues/297), [#298](../issues/298), [#299](../issues/299), [#307](../issues/307), ) - [@Skrirex](https://github.com/Skrirex)
+* Added Weapons ([#282](../issues/282)) - [@Meusel](https://github.com/Meusel)
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Changed map2Jungle.json tile data and session view ([#287](../issues/287), [#286](../issues/286)) - [@Richard12434](https://github.com/Richard12434)
+* Refactored Equipment ([#310](../issues/310), [#311](../issues/311)) - [@Konrad003](https://github.com/Konrad003)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed Map Drawing Bug ([#316](../issues/316), [#317](../issues/317)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed map calculation at checkIfFree ([#288](../issues/288), [#236](../issues/236)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed Equipments Constructors ([#313](../issues/313), [#314](../issues/314)) - [@Konrad003](https://github.com/Konrad003)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
