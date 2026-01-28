@@ -2,7 +2,7 @@
 
 ## [[style.css]]
 
-## [[game.js]]
+## [[Game]]
 
 ## [[Map]]
 
