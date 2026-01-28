@@ -378,13 +378,24 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 
 ## Woche 14 — 2026-01-29 bis 2026-02-04
 ### ✨ Added
-* *Keine relevanten Änderungen.*
+* Added Level up screen with items weapons and equipment ([#371](../issues/371),[#225](../issues/225)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Added Musik and Sound Effects ([#321](../issues/321), [#215](../issues/215)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* Added Designs and weapons ([#320](../issues/320), [#322](../issues/322)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer), [@Meusel](https://github.com/Meusel), [@Skrirex](https://github.com/Skrirex), [@Konrad003](https://github.com/Konrad003)
+* Added Total stats ([#359](../issues/359), [#356](../issues/356)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* 
 
 ### 🔄 Changed
-* *Keine relevanten Änderungen.*
+* Removed movement boost Drop ([#337](../issues/337), [#336](../issues/336)) - [@Skrirex](https://github.com/Skrirex)
+* Changed color variables in CSS ([#339](../issues/339), [#324](../issues/324)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Changed weapon import path ([#370](../issues/370), [#332](../issues/332)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Changed screens and added new screen ([#358](../issues/358), [#331](../issues/331)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
+* Fixed waffen config null error ([#357](../issues/357), [#355](../issues/355)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed enemy spawning ([#374](../issues/374), [#373](../issues/373)) - [@linusknauer](https://github.com/linusknauer)
+* Fixed ingame settings ([#386](../issues/386), [#385](../issues/385), [#384](../issues/384), [#387](../issues/387))  - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* Fixed Extra Projectile bug ([#380](../issues/380), [#379](../issues/379)) - [@Konrad003](https://github.com/Konrad003)
+* Fixed goblin Nuke bug ([#376](../issues/376), [#375](../issues/375)) - [@Skrirex](https://github.com/Skrirex)
 
 ### 📚 Docs
 * *Keine Updates an der Dokumentation.*
