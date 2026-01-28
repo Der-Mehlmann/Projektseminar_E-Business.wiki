@@ -384,6 +384,8 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Added Total stats ([#359](../issues/359), [#356](../issues/356)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
 * Added red Glow while Attack Boost is active ([#343](../issues/343), [#345](../issues/345)) - [@Skrirex](https://github.com/Skrirex)
 * Added radius equipment ([#341](../issues/341), [#344](../issues/344)) - [@Konrad003](https://github.com/Konrad003)
+* Added Special Character ([#390](../issues/390) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* Added Projectile Designs ([#382](../issues/382), [#383](../issues/383)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
 
 ### 🔄 Changed
 * Removed movement boost Drop ([#337](../issues/337), [#336](../issues/336)) - [@Skrirex](https://github.com/Skrirex)
@@ -392,7 +394,11 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Changed screens and added new screen ([#358](../issues/358), [#331](../issues/331)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 * Improved Enemy AI ([#354](../issues/354), [#351](../issues/351)) - [@Richard12434](https://github.com/Richard12434)
 * Nuke destroys Single Drops ([#340](../issues/340), [#342](../issues/342), [#346](../issues/346)) - [@Konrad003](https://github.com/Konrad003), [@Skrirex](https://github.com/Skrirex)
-* Balancing ([#339](../issues/339), [#348](../issues/348)) - [@Skrirex](https://github.com/Skrirex), [@Konrad003](https://github.com/Konrad003), [@Meusel](https://github.com/Meusel)
+* Balancing ([#339](../issues/339), [#348](../issues/348), [#377](../issues/377), [#393](../issues/393)) - [@Skrirex](https://github.com/Skrirex), [@Konrad003](https://github.com/Konrad003), [@Meusel](https://github.com/Meusel)
+* Changed / hid Testcases ([#326](../issues/326), [#388](../issues/388)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Changed Enemy touch Damage ([#182](../issues/182)) - Closed as Completed by [@Richard12434](https://github.com/Richard12434)
+* Changed Restart Logic ([#325](../issues/325), [#391](../issues/391)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
+* Enhanced Stats Screen ([#394](../issues/394)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
 
 ### 🐛 Fixed
 * Fixed waffen config null error ([#357](../issues/357), [#355](../issues/355)) - [@Richard12434](https://github.com/Richard12434)
@@ -402,34 +408,17 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Fixed goblin Nuke bug ([#376](../issues/376), [#375](../issues/375)) - [@Skrirex](https://github.com/Skrirex)
 * Fixed Slime HP ([#360](../issues/360)) - [@Richard12434](https://github.com/Richard12434)
 * Fixed Boomerang bug ([#366](../issues/366), [#361](../issues/361)) - [@Richard12434](https://github.com/Richard12434)
+* Fixed Enemy Projectiles when Enemy dies ([#262](../issues/262), [#393](../issues/393)) - [@Meusel](https://github.com/Meusel)
+* Fix Nuke Bug ([#364](../issues/364)) - Closed as Completed by [@Richard12434](https://github.com/Richard12434)
 
 ### 📚 Docs
-* *Keine Updates an der Dokumentation.*
+* Updated Doc for Repo ([#329](../issues/329)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
+* Cleaned Repo ([#327](../issues/327), [#3xx](../issues/3xx)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Cleaned Project ([#328](../issues/328)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
 * *Keine Sicherheitsupdates.*
 
-
-
-## Woche 15 — 2026-02-05 bis 2026-02-11
-### ✨ Added
-* *Keine relevanten Änderungen.*
-
-### 🔄 Changed
-* *Keine relevanten Änderungen.*
-
-### 🐛 Fixed
-* *Keine relevanten Bugfixes.*
-
-### 📚 Docs
-* *Keine Updates an der Dokumentation.*
-
-### 🧹 Chore/Infra
-* *Keine internen Änderungen.*
-
-### 🔒 Security
-* *Keine Sicherheitsupdates.*
-
+# _Herzlichen Glückwunsch! 🎉 Du hast das Ende des Changelogs erreicht._
