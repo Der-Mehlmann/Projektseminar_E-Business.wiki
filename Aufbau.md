@@ -6,9 +6,9 @@
 
 ## [[Map]]
 
-## [[player.js]]
+## [[Player]]
 
-## [[enemy.js]]
+## [[Enemies-1]]
 
 ## [[entity.js]]
 
