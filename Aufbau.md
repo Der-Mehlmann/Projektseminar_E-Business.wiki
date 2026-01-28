@@ -14,8 +14,6 @@
 
 ## [[Items]]
 
-## [[weapon.js]]
+## [[Weapons]]
 
-## [[obstacles.js]]
-
-## [[projectile.js]]
+## [[Projectiles]]
