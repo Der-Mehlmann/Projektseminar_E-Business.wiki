@@ -8,7 +8,7 @@
 
 ## [[Player]]
 
-## [[Enemies‐1]]
+## [[Enemies]]
 
 ## [[Entities]]
 
