@@ -4,7 +4,7 @@
 
 ## [[game.js]]
 
-## [[map.js]]
+## [[Map]]
 
 ## [[player.js]]
 
