@@ -17,3 +17,5 @@
 ## [[Weapons]]
 
 ## [[Projectiles]]
+
+## [[Level Up]]
