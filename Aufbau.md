@@ -1,6 +1,6 @@
-## [[index.html]]
+## [[HTML]]
 
-## [[style.css]]
+## [[Style with CSS]]
 
 ## [[Game]]
 
