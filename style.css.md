@@ -1,4 +1,4 @@
-## 2. Style.css Documentation
+## Style.css Documentation
 
 The `style.css` file defines the visual appearance of **Vampirio.io**, implementing an 8-bit, pixel-art aesthetic. It uses custom fonts, a strict color palette, and CSS flexbox for layout management.
 
