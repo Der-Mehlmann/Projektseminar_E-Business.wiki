@@ -415,7 +415,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 * Updated Doc for Repo ([#329](../issues/329)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🧹 Chore/Infra
-* Cleaned Repo ([#327](../issues/327), [#3xx](../issues/3xx)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
+* Cleaned Repo ([#327](../issues/327), [#395](../issues/395)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann), [@linusknauer](https://github.com/linusknauer)
 * Cleaned Project ([#328](../issues/328)) - [@Der-Mehlmann](https://github.com/Der-Mehlmann)
 
 ### 🔒 Security
