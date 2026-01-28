@@ -10,9 +10,9 @@
 
 ## [[Enemies‐1]]
 
-## [[entity.js]]
+## [[Entities]]
 
-## [[item.js]]
+## [[Items]]
 
 ## [[weapon.js]]
 
