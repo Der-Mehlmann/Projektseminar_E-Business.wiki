@@ -328,7 +328,7 @@ Hinweis: Wochen laufen jeweils über 7 Tage, beginnend am 2025-10-30.
 ## Woche 12 — 2026-01-15 bis 2026-01-21
 ### ✨ Added
 * Added Enemies ([#241](../issues/241), [#242](../issues/242), [#243](../issues/243), [#244](../issues/244), [#246](../issues/246), [#245](../issues/245), [#247](../issues/247), [#263](../issues/263), [#268](../issues/268), [#270](../issues/270), [#277](../issues/277)) - [@Richard12434](https://github.com/Richard12434)
-* Added Equipments ([#248](../issues/248), [#264](../issues/264), [#265](../issues/265), [#266](../issues/266), [#197](../issues/197), [#272](../issues/272), [#289](../issues/289), [#208](../issues/208), [#252](../issues/252), [#253](../issues/253), [#254](../issues/254), [#255](../issues/255), [#256](../issues/256), [#257](../issues/257), [#251](../issues/251)) - [@Richard12434](https://github.com/Richard12434)
+* Added Equipments ([#248](../issues/248), [#264](../issues/264), [#265](../issues/265), [#266](../issues/266), [#197](../issues/197), [#272](../issues/272), [#289](../issues/289), [#208](../issues/208), [#252](../issues/252), [#253](../issues/253), [#254](../issues/254), [#255](../issues/255), [#256](../issues/256), [#257](../issues/257), [#251](../issues/251)) - [@Konrad003](https://github.com/Konrad003)
 * Added New Map ([#280](../issues/280), [#285](../issues/285)) - [@Richard12434](https://github.com/Richard12434)
 
 ### 🔄 Changed
